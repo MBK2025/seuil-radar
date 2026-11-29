@@ -55,5 +55,19 @@
     "credits_elevenlabs": 3536,
     "fichier": "etsi-004-soleil-eteint-hugo.mp4",
     "note": "1re version avec Loïc (1768 crédits) remplacée par Hugo à la demande de Moubarak"
+  },
+  {
+    "numero": 5,
+    "date": "2026-11-29",
+    "slug": "005-terre-arrete",
+    "question": "Et si la Terre s'arrêtait de tourner ?",
+    "theme": "physique / Terre",
+    "duree_s": 84.0,
+    "publie": true,
+    "heure": "18:47",
+    "voix": "Hugo",
+    "voix_id": "3Tp5mYhT9wrfnry9pzvV",
+    "credits_elevenlabs": 1682,
+    "fichier": "etsi-005-terre-arrete.mp4"
   }
 ]

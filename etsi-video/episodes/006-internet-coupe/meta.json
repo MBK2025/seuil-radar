@@ -1,0 +1,20 @@
+{
+  "titre": "Et si Internet s'arrêtait partout dans le monde ?",
+  "domaine": "technologie et Internet",
+  "style": "classic",
+  "legende": "Et si Internet s'arrêtait partout dans le monde, d'un seul coup ? Spoiler : tout tient à des câbles pas plus larges qu'un tuyau d'arrosage… Sans Internet, tu tiendrais combien de jours ?",
+  "hashtags": ["#etsi", "#lesaviezvous", "#apprendresurtiktok", "#internet", "#science", "#technologie"],
+  "sources": [
+    "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions",
+    "https://resources.telegeography.com/2023-mythbusting-part-3",
+    "https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx",
+    "https://www.internetsociety.org/fr/resources/policybriefs/2025/renforcer-la-resilience-des-infrastructures-internet-sous%e2%80%91marines/",
+    "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx",
+    "https://www.itu.int/fr/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx",
+    "https://home.cern/fr/science/computing/birth-web",
+    "https://www.britishcouncil.org/anyone-anywhere/history-web",
+    "https://gisgeography.com/can-gps-work-without-the-internet/",
+    "https://www.onxmaps.com/hunt/blog/does-gps-work-without-data"
+  ],
+  "voix": "Hugo (3Tp5mYhT9wrfnry9pzvV), ElevenLabs eleven_v4"
+}

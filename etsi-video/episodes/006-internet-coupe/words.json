@@ -1,0 +1,2117 @@
+{
+ "duration": 79.490612,
+ "words": [
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 0.0,
+   "e": 0.172,
+   "seg": 0
+  },
+  {
+   "w": "si",
+   "style": null,
+   "syl": 1,
+   "s": 0.172,
+   "e": 0.345,
+   "seg": 0
+  },
+  {
+   "w": "Internet",
+   "style": null,
+   "syl": 3,
+   "s": 0.345,
+   "e": 0.862,
+   "seg": 0
+  },
+  {
+   "w": "s'arrêtait",
+   "style": null,
+   "syl": 3,
+   "s": 0.862,
+   "e": 1.38,
+   "seg": 0
+  },
+  {
+   "w": "partout",
+   "style": null,
+   "syl": 2,
+   "s": 1.38,
+   "e": 1.725,
+   "seg": 0
+  },
+  {
+   "w": "dans",
+   "style": null,
+   "syl": 1,
+   "s": 1.725,
+   "e": 1.897,
+   "seg": 0
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 1.897,
+   "e": 2.07,
+   "seg": 0
+  },
+  {
+   "w": "monde,",
+   "style": null,
+   "syl": 2,
+   "s": 2.07,
+   "e": 2.415,
+   "seg": 0
+  },
+  {
+   "w": "d'un",
+   "style": null,
+   "syl": 1,
+   "s": 2.415,
+   "e": 2.587,
+   "seg": 0
+  },
+  {
+   "w": "seul",
+   "style": null,
+   "syl": 1,
+   "s": 2.587,
+   "e": 2.76,
+   "seg": 0
+  },
+  {
+   "w": "coup ?",
+   "style": "italic",
+   "syl": 1,
+   "s": 2.76,
+   "e": 2.932,
+   "seg": 0
+  },
+  {
+   "w": "Là,",
+   "style": null,
+   "syl": 1,
+   "s": 3.204,
+   "e": 3.383,
+   "seg": 1
+  },
+  {
+   "w": "maintenant,",
+   "style": null,
+   "syl": 3,
+   "s": 3.383,
+   "e": 3.921,
+   "seg": 1
+  },
+  {
+   "w": "pour",
+   "style": null,
+   "syl": 1,
+   "s": 4.115,
+   "e": 4.269,
+   "seg": 2
+  },
+  {
+   "w": "6",
+   "style": "bold",
+   "syl": 1,
+   "s": 4.269,
+   "e": 4.424,
+   "seg": 2
+  },
+  {
+   "w": "milliards",
+   "style": null,
+   "syl": 2,
+   "s": 4.424,
+   "e": 4.732,
+   "seg": 2
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 4.732,
+   "e": 4.887,
+   "seg": 2
+  },
+  {
+   "w": "personnes.",
+   "style": null,
+   "syl": 3,
+   "s": 4.887,
+   "e": 5.35,
+   "seg": 2
+  },
+  {
+   "w": "Tes",
+   "style": null,
+   "syl": 1,
+   "s": 5.607,
+   "e": 5.794,
+   "seg": 3
+  },
+  {
+   "w": "messages,",
+   "style": null,
+   "syl": 3,
+   "s": 5.794,
+   "e": 6.355,
+   "seg": 3
+  },
+  {
+   "w": "tes",
+   "style": null,
+   "syl": 1,
+   "s": 6.355,
+   "e": 6.542,
+   "seg": 3
+  },
+  {
+   "w": "vidéos,",
+   "style": null,
+   "syl": 2,
+   "s": 6.542,
+   "e": 6.916,
+   "seg": 3
+  },
+  {
+   "w": "tes",
+   "style": null,
+   "syl": 1,
+   "s": 6.916,
+   "e": 7.103,
+   "seg": 3
+  },
+  {
+   "w": "réseaux",
+   "style": null,
+   "syl": 2,
+   "s": 7.103,
+   "e": 7.477,
+   "seg": 3
+  },
+  {
+   "w": "sociaux…",
+   "style": null,
+   "syl": 2,
+   "s": 7.477,
+   "e": 7.851,
+   "seg": 3
+  },
+  {
+   "w": "tout",
+   "style": null,
+   "syl": 1,
+   "s": 8.084,
+   "e": 8.252,
+   "seg": 4
+  },
+  {
+   "w": "se",
+   "style": null,
+   "syl": 1,
+   "s": 8.252,
+   "e": 8.419,
+   "seg": 4
+  },
+  {
+   "w": "fige.",
+   "style": "italic",
+   "syl": 2,
+   "s": 8.419,
+   "e": 8.754,
+   "seg": 4
+  },
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 9.114,
+   "e": 9.234,
+   "seg": 5
+  },
+  {
+   "w": "ça",
+   "style": null,
+   "syl": 1,
+   "s": 9.234,
+   "e": 9.353,
+   "seg": 5
+  },
+  {
+   "w": "ne",
+   "style": null,
+   "syl": 1,
+   "s": 9.353,
+   "e": 9.473,
+   "seg": 5
+  },
+  {
+   "w": "s'arrête",
+   "style": null,
+   "syl": 2,
+   "s": 9.473,
+   "e": 9.712,
+   "seg": 5
+  },
+  {
+   "w": "pas",
+   "style": null,
+   "syl": 1,
+   "s": 9.712,
+   "e": 9.831,
+   "seg": 5
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 9.831,
+   "e": 9.951,
+   "seg": 5
+  },
+  {
+   "w": "ton",
+   "style": null,
+   "syl": 1,
+   "s": 9.951,
+   "e": 10.07,
+   "seg": 5
+  },
+  {
+   "w": "téléphone.",
+   "style": null,
+   "syl": 4,
+   "s": 10.07,
+   "e": 10.548,
+   "seg": 5
+  },
+  {
+   "w": "Payer",
+   "style": null,
+   "syl": 1,
+   "s": 10.85,
+   "e": 11.024,
+   "seg": 6
+  },
+  {
+   "w": "par",
+   "style": null,
+   "syl": 1,
+   "s": 11.024,
+   "e": 11.198,
+   "seg": 6
+  },
+  {
+   "w": "carte,",
+   "style": null,
+   "syl": 2,
+   "s": 11.198,
+   "e": 11.546,
+   "seg": 6
+  },
+  {
+   "w": "réserver",
+   "style": null,
+   "syl": 3,
+   "s": 11.546,
+   "e": 12.069,
+   "seg": 6
+  },
+  {
+   "w": "un",
+   "style": null,
+   "syl": 1,
+   "s": 12.069,
+   "e": 12.243,
+   "seg": 6
+  },
+  {
+   "w": "train,",
+   "style": null,
+   "syl": 1,
+   "s": 12.243,
+   "e": 12.417,
+   "seg": 6
+  },
+  {
+   "w": "suivre",
+   "style": null,
+   "syl": 1,
+   "s": 12.417,
+   "e": 12.591,
+   "seg": 6
+  },
+  {
+   "w": "un",
+   "style": null,
+   "syl": 1,
+   "s": 12.591,
+   "e": 12.765,
+   "seg": 6
+  },
+  {
+   "w": "colis :",
+   "style": null,
+   "syl": 2,
+   "s": 12.765,
+   "e": 13.113,
+   "seg": 6
+  },
+  {
+   "w": "beaucoup",
+   "style": null,
+   "syl": 2,
+   "s": 13.113,
+   "e": 13.461,
+   "seg": 6
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 13.461,
+   "e": 13.635,
+   "seg": 6
+  },
+  {
+   "w": "ces",
+   "style": null,
+   "syl": 1,
+   "s": 13.635,
+   "e": 13.809,
+   "seg": 6
+  },
+  {
+   "w": "gestes",
+   "style": null,
+   "syl": 1,
+   "s": 13.809,
+   "e": 13.983,
+   "seg": 6
+  },
+  {
+   "w": "passent",
+   "style": null,
+   "syl": 2,
+   "s": 13.983,
+   "e": 14.331,
+   "seg": 6
+  },
+  {
+   "w": "par",
+   "style": null,
+   "syl": 1,
+   "s": 14.331,
+   "e": 14.505,
+   "seg": 6
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 14.505,
+   "e": 14.679,
+   "seg": 6
+  },
+  {
+   "w": "réseau.",
+   "style": "italic",
+   "syl": 2,
+   "s": 14.679,
+   "e": 15.027,
+   "seg": 6
+  },
+  {
+   "w": "Sans",
+   "style": null,
+   "syl": 1,
+   "s": 15.027,
+   "e": 15.201,
+   "seg": 6
+  },
+  {
+   "w": "lui,",
+   "style": null,
+   "syl": 1,
+   "s": 15.201,
+   "e": 15.375,
+   "seg": 6
+  },
+  {
+   "w": "il",
+   "style": null,
+   "syl": 1,
+   "s": 15.672,
+   "e": 15.866,
+   "seg": 7
+  },
+  {
+   "w": "faudrait",
+   "style": null,
+   "syl": 2,
+   "s": 15.866,
+   "e": 16.255,
+   "seg": 7
+  },
+  {
+   "w": "probablement",
+   "style": null,
+   "syl": 4,
+   "s": 16.255,
+   "e": 17.031,
+   "seg": 7
+  },
+  {
+   "w": "ressortir",
+   "style": null,
+   "syl": 3,
+   "s": 17.031,
+   "e": 17.613,
+   "seg": 7
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 17.613,
+   "e": 17.807,
+   "seg": 7
+  },
+  {
+   "w": "billets.",
+   "style": "italic",
+   "syl": 2,
+   "s": 17.807,
+   "e": 18.195,
+   "seg": 7
+  },
+  {
+   "w": "Mais",
+   "style": null,
+   "syl": 1,
+   "s": 18.613,
+   "e": 18.744,
+   "seg": 8
+  },
+  {
+   "w": "attends.",
+   "style": null,
+   "syl": 2,
+   "s": 18.744,
+   "e": 19.007,
+   "seg": 8
+  },
+  {
+   "w": "Internet,",
+   "style": null,
+   "syl": 3,
+   "s": 19.386,
+   "e": 19.928,
+   "seg": 9
+  },
+  {
+   "w": "ce",
+   "style": null,
+   "syl": 1,
+   "s": 19.928,
+   "e": 20.109,
+   "seg": 9
+  },
+  {
+   "w": "n'est",
+   "style": null,
+   "syl": 1,
+   "s": 20.109,
+   "e": 20.29,
+   "seg": 9
+  },
+  {
+   "w": "pas",
+   "style": null,
+   "syl": 1,
+   "s": 20.29,
+   "e": 20.47,
+   "seg": 9
+  },
+  {
+   "w": "un",
+   "style": null,
+   "syl": 1,
+   "s": 20.47,
+   "e": 20.651,
+   "seg": 9
+  },
+  {
+   "w": "nuage",
+   "style": null,
+   "syl": 1,
+   "s": 20.651,
+   "e": 20.832,
+   "seg": 9
+  },
+  {
+   "w": "dans",
+   "style": null,
+   "syl": 1,
+   "s": 20.832,
+   "e": 21.012,
+   "seg": 9
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 21.012,
+   "e": 21.193,
+   "seg": 9
+  },
+  {
+   "w": "ciel.",
+   "style": null,
+   "syl": 1,
+   "s": 21.193,
+   "e": 21.374,
+   "seg": 9
+  },
+  {
+   "w": "C'est",
+   "style": null,
+   "syl": 1,
+   "s": 21.649,
+   "e": 21.824,
+   "seg": 10
+  },
+  {
+   "w": "surtout",
+   "style": null,
+   "syl": 2,
+   "s": 21.824,
+   "e": 22.174,
+   "seg": 10
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 22.174,
+   "e": 22.349,
+   "seg": 10
+  },
+  {
+   "w": "câbles,",
+   "style": null,
+   "syl": 2,
+   "s": 22.349,
+   "e": 22.699,
+   "seg": 10
+  },
+  {
+   "w": "posés",
+   "style": null,
+   "syl": 2,
+   "s": 22.699,
+   "e": 23.05,
+   "seg": 10
+  },
+  {
+   "w": "au",
+   "style": null,
+   "syl": 1,
+   "s": 23.05,
+   "e": 23.225,
+   "seg": 10
+  },
+  {
+   "w": "fond",
+   "style": null,
+   "syl": 1,
+   "s": 23.225,
+   "e": 23.4,
+   "seg": 10
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 23.4,
+   "e": 23.575,
+   "seg": 10
+  },
+  {
+   "w": "l'océan.",
+   "style": "italic",
+   "syl": 2,
+   "s": 23.575,
+   "e": 23.925,
+   "seg": 10
+  },
+  {
+   "w": "Environ",
+   "style": null,
+   "syl": 3,
+   "s": 24.31,
+   "e": 24.824,
+   "seg": 11
+  },
+  {
+   "w": "99",
+   "style": "bold",
+   "syl": 5,
+   "s": 24.824,
+   "e": 25.679,
+   "seg": 11
+  },
+  {
+   "w": "%",
+   "style": null,
+   "syl": 1,
+   "s": 25.679,
+   "e": 25.85,
+   "seg": 11
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 25.85,
+   "e": 26.021,
+   "seg": 11
+  },
+  {
+   "w": "données",
+   "style": null,
+   "syl": 2,
+   "s": 26.021,
+   "e": 26.363,
+   "seg": 11
+  },
+  {
+   "w": "qui",
+   "style": null,
+   "syl": 1,
+   "s": 26.363,
+   "e": 26.535,
+   "seg": 11
+  },
+  {
+   "w": "passent",
+   "style": null,
+   "syl": 2,
+   "s": 26.535,
+   "e": 26.877,
+   "seg": 11
+  },
+  {
+   "w": "d'un",
+   "style": null,
+   "syl": 1,
+   "s": 26.877,
+   "e": 27.048,
+   "seg": 11
+  },
+  {
+   "w": "continent",
+   "style": null,
+   "syl": 3,
+   "s": 27.048,
+   "e": 27.561,
+   "seg": 11
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 27.561,
+   "e": 27.732,
+   "seg": 11
+  },
+  {
+   "w": "l'autre",
+   "style": null,
+   "syl": 1,
+   "s": 27.732,
+   "e": 27.903,
+   "seg": 11
+  },
+  {
+   "w": "voyagent",
+   "style": null,
+   "syl": 2,
+   "s": 27.903,
+   "e": 28.246,
+   "seg": 11
+  },
+  {
+   "w": "dans",
+   "style": null,
+   "syl": 1,
+   "s": 28.246,
+   "e": 28.417,
+   "seg": 11
+  },
+  {
+   "w": "ces",
+   "style": null,
+   "syl": 1,
+   "s": 28.417,
+   "e": 28.588,
+   "seg": 11
+  },
+  {
+   "w": "câbles",
+   "style": null,
+   "syl": 1,
+   "s": 28.588,
+   "e": 28.759,
+   "seg": 11
+  },
+  {
+   "w": "sous-marins.",
+   "style": null,
+   "syl": 3,
+   "s": 28.759,
+   "e": 29.272,
+   "seg": 11
+  },
+  {
+   "w": "Il",
+   "style": null,
+   "syl": 1,
+   "s": 29.529,
+   "e": 29.694,
+   "seg": 12
+  },
+  {
+   "w": "y",
+   "style": null,
+   "syl": 1,
+   "s": 29.694,
+   "e": 29.86,
+   "seg": 12
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 29.86,
+   "e": 30.026,
+   "seg": 12
+  },
+  {
+   "w": "a",
+   "style": null,
+   "syl": 1,
+   "s": 30.026,
+   "e": 30.192,
+   "seg": 12
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 30.192,
+   "e": 30.358,
+   "seg": 12
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 30.358,
+   "e": 30.523,
+   "seg": 12
+  },
+  {
+   "w": "500,",
+   "style": null,
+   "syl": 2,
+   "s": 30.523,
+   "e": 30.855,
+   "seg": 12
+  },
+  {
+   "w": "et",
+   "style": null,
+   "syl": 1,
+   "s": 30.855,
+   "e": 31.021,
+   "seg": 12
+  },
+  {
+   "w": "la",
+   "style": null,
+   "syl": 1,
+   "s": 31.021,
+   "e": 31.187,
+   "seg": 12
+  },
+  {
+   "w": "plupart",
+   "style": null,
+   "syl": 2,
+   "s": 31.187,
+   "e": 31.518,
+   "seg": 12
+  },
+  {
+   "w": "sont",
+   "style": null,
+   "syl": 1,
+   "s": 31.518,
+   "e": 31.684,
+   "seg": 12
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 31.684,
+   "e": 31.85,
+   "seg": 12
+  },
+  {
+   "w": "peine",
+   "style": null,
+   "syl": 1,
+   "s": 31.85,
+   "e": 32.015,
+   "seg": 12
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 32.015,
+   "e": 32.181,
+   "seg": 12
+  },
+  {
+   "w": "larges",
+   "style": null,
+   "syl": 1,
+   "s": 32.181,
+   "e": 32.347,
+   "seg": 12
+  },
+  {
+   "w": "qu'un",
+   "style": null,
+   "syl": 2,
+   "s": 32.347,
+   "e": 32.679,
+   "seg": 12
+  },
+  {
+   "w": "tuyau",
+   "style": "italic",
+   "syl": 1,
+   "s": 32.679,
+   "e": 32.844,
+   "seg": 12
+  },
+  {
+   "w": "d'arrosage.",
+   "style": null,
+   "syl": 4,
+   "s": 32.844,
+   "e": 33.508,
+   "seg": 12
+  },
+  {
+   "w": "À",
+   "style": null,
+   "syl": 1,
+   "s": 33.764,
+   "e": 33.962,
+   "seg": 13
+  },
+  {
+   "w": "l'intérieur,",
+   "style": null,
+   "syl": 3,
+   "s": 33.962,
+   "e": 34.558,
+   "seg": 13
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 34.558,
+   "e": 34.756,
+   "seg": 13
+  },
+  {
+   "w": "fines",
+   "style": null,
+   "syl": 1,
+   "s": 34.756,
+   "e": 34.955,
+   "seg": 13
+  },
+  {
+   "w": "fibres",
+   "style": null,
+   "syl": 1,
+   "s": 34.955,
+   "e": 35.153,
+   "seg": 13
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 35.153,
+   "e": 35.352,
+   "seg": 13
+  },
+  {
+   "w": "verre",
+   "style": null,
+   "syl": 1,
+   "s": 35.352,
+   "e": 35.55,
+   "seg": 13
+  },
+  {
+   "w": "transportent",
+   "style": null,
+   "syl": 3,
+   "s": 35.55,
+   "e": 36.146,
+   "seg": 13
+  },
+  {
+   "w": "tes",
+   "style": null,
+   "syl": 1,
+   "s": 36.146,
+   "e": 36.344,
+   "seg": 13
+  },
+  {
+   "w": "données",
+   "style": null,
+   "syl": 2,
+   "s": 36.344,
+   "e": 36.741,
+   "seg": 13
+  },
+  {
+   "w": "sous",
+   "style": null,
+   "syl": 1,
+   "s": 36.741,
+   "e": 36.94,
+   "seg": 13
+  },
+  {
+   "w": "forme",
+   "style": null,
+   "syl": 1,
+   "s": 36.94,
+   "e": 37.138,
+   "seg": 13
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 37.138,
+   "e": 37.337,
+   "seg": 13
+  },
+  {
+   "w": "lumière.",
+   "style": "italic",
+   "syl": 3,
+   "s": 37.337,
+   "e": 37.933,
+   "seg": 13
+  },
+  {
+   "w": "Chaque",
+   "style": null,
+   "syl": 2,
+   "s": 38.242,
+   "e": 38.597,
+   "seg": 14
+  },
+  {
+   "w": "année,",
+   "style": null,
+   "syl": 2,
+   "s": 38.597,
+   "e": 38.951,
+   "seg": 14
+  },
+  {
+   "w": "environ",
+   "style": null,
+   "syl": 3,
+   "s": 38.951,
+   "e": 39.483,
+   "seg": 14
+  },
+  {
+   "w": "200",
+   "style": "bold",
+   "syl": 2,
+   "s": 39.483,
+   "e": 39.837,
+   "seg": 14
+  },
+  {
+   "w": "pannes",
+   "style": null,
+   "syl": 1,
+   "s": 39.837,
+   "e": 40.014,
+   "seg": 14
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 40.014,
+   "e": 40.191,
+   "seg": 14
+  },
+  {
+   "w": "touchent.",
+   "style": null,
+   "syl": 2,
+   "s": 40.191,
+   "e": 40.545,
+   "seg": 14
+  },
+  {
+   "w": "Le",
+   "style": null,
+   "syl": 1,
+   "s": 40.736,
+   "e": 40.904,
+   "seg": 15
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 40.904,
+   "e": 41.072,
+   "seg": 15
+  },
+  {
+   "w": "souvent,",
+   "style": null,
+   "syl": 2,
+   "s": 41.072,
+   "e": 41.407,
+   "seg": 15
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 41.407,
+   "e": 41.575,
+   "seg": 15
+  },
+  {
+   "w": "cause",
+   "style": null,
+   "syl": 1,
+   "s": 41.575,
+   "e": 41.742,
+   "seg": 15
+  },
+  {
+   "w": "d'ancres",
+   "style": null,
+   "syl": 1,
+   "s": 41.742,
+   "e": 41.91,
+   "seg": 15
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 41.91,
+   "e": 42.078,
+   "seg": 15
+  },
+  {
+   "w": "bateaux",
+   "style": null,
+   "syl": 2,
+   "s": 42.078,
+   "e": 42.413,
+   "seg": 15
+  },
+  {
+   "w": "et",
+   "style": null,
+   "syl": 1,
+   "s": 42.413,
+   "e": 42.581,
+   "seg": 15
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 42.581,
+   "e": 42.748,
+   "seg": 15
+  },
+  {
+   "w": "filets",
+   "style": null,
+   "syl": 2,
+   "s": 42.748,
+   "e": 43.084,
+   "seg": 15
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 43.084,
+   "e": 43.252,
+   "seg": 15
+  },
+  {
+   "w": "pêche.",
+   "style": "italic",
+   "syl": 2,
+   "s": 43.252,
+   "e": 43.587,
+   "seg": 15
+  },
+  {
+   "w": "Mais",
+   "style": null,
+   "syl": 1,
+   "s": 43.82,
+   "e": 43.946,
+   "seg": 16
+  },
+  {
+   "w": "voilà",
+   "style": null,
+   "syl": 2,
+   "s": 43.946,
+   "e": 44.197,
+   "seg": 16
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 44.197,
+   "e": 44.323,
+   "seg": 16
+  },
+  {
+   "w": "rebondissement :",
+   "style": null,
+   "syl": 5,
+   "s": 44.323,
+   "e": 44.951,
+   "seg": 16
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 45.203,
+   "e": 45.368,
+   "seg": 17
+  },
+  {
+   "w": "opérateurs",
+   "style": null,
+   "syl": 4,
+   "s": 45.368,
+   "e": 46.025,
+   "seg": 17
+  },
+  {
+   "w": "répartissent",
+   "style": null,
+   "syl": 4,
+   "s": 46.025,
+   "e": 46.682,
+   "seg": 17
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 46.682,
+   "e": 46.846,
+   "seg": 17
+  },
+  {
+   "w": "données",
+   "style": null,
+   "syl": 2,
+   "s": 46.846,
+   "e": 47.175,
+   "seg": 17
+  },
+  {
+   "w": "sur",
+   "style": null,
+   "syl": 1,
+   "s": 47.175,
+   "e": 47.339,
+   "seg": 17
+  },
+  {
+   "w": "plusieurs",
+   "style": null,
+   "syl": 2,
+   "s": 47.339,
+   "e": 47.668,
+   "seg": 17
+  },
+  {
+   "w": "câbles.",
+   "style": null,
+   "syl": 2,
+   "s": 47.668,
+   "e": 47.996,
+   "seg": 17
+  },
+  {
+   "w": "Si",
+   "style": null,
+   "syl": 1,
+   "s": 48.227,
+   "e": 48.401,
+   "seg": 18
+  },
+  {
+   "w": "l'un",
+   "style": null,
+   "syl": 1,
+   "s": 48.401,
+   "e": 48.576,
+   "seg": 18
+  },
+  {
+   "w": "casse,",
+   "style": null,
+   "syl": 2,
+   "s": 48.576,
+   "e": 48.925,
+   "seg": 18
+  },
+  {
+   "w": "elles",
+   "style": null,
+   "syl": 1,
+   "s": 48.925,
+   "e": 49.099,
+   "seg": 18
+  },
+  {
+   "w": "prennent",
+   "style": null,
+   "syl": 2,
+   "s": 49.099,
+   "e": 49.448,
+   "seg": 18
+  },
+  {
+   "w": "un",
+   "style": null,
+   "syl": 1,
+   "s": 49.448,
+   "e": 49.623,
+   "seg": 18
+  },
+  {
+   "w": "autre",
+   "style": null,
+   "syl": 1,
+   "s": 49.623,
+   "e": 49.797,
+   "seg": 18
+  },
+  {
+   "w": "chemin.",
+   "style": "italic",
+   "syl": 2,
+   "s": 49.797,
+   "e": 50.146,
+   "seg": 18
+  },
+  {
+   "w": "Pour",
+   "style": null,
+   "syl": 1,
+   "s": 50.392,
+   "e": 50.57,
+   "seg": 19
+  },
+  {
+   "w": "tout",
+   "style": null,
+   "syl": 1,
+   "s": 50.57,
+   "e": 50.749,
+   "seg": 19
+  },
+  {
+   "w": "couper,",
+   "style": null,
+   "syl": 2,
+   "s": 50.749,
+   "e": 51.107,
+   "seg": 19
+  },
+  {
+   "w": "il",
+   "style": null,
+   "syl": 1,
+   "s": 51.107,
+   "e": 51.286,
+   "seg": 19
+  },
+  {
+   "w": "faudrait",
+   "style": null,
+   "syl": 2,
+   "s": 51.286,
+   "e": 51.643,
+   "seg": 19
+  },
+  {
+   "w": "donc",
+   "style": null,
+   "syl": 1,
+   "s": 51.643,
+   "e": 51.822,
+   "seg": 19
+  },
+  {
+   "w": "s'attaquer",
+   "style": null,
+   "syl": 3,
+   "s": 51.822,
+   "e": 52.358,
+   "seg": 19
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 52.358,
+   "e": 52.537,
+   "seg": 19
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 52.537,
+   "e": 52.716,
+   "seg": 19
+  },
+  {
+   "w": "centaines",
+   "style": null,
+   "syl": 2,
+   "s": 52.716,
+   "e": 53.074,
+   "seg": 19
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 53.074,
+   "e": 53.252,
+   "seg": 19
+  },
+  {
+   "w": "câbles",
+   "style": null,
+   "syl": 1,
+   "s": 53.252,
+   "e": 53.431,
+   "seg": 19
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 53.431,
+   "e": 53.61,
+   "seg": 19
+  },
+  {
+   "w": "même",
+   "style": null,
+   "syl": 1,
+   "s": 53.61,
+   "e": 53.789,
+   "seg": 19
+  },
+  {
+   "w": "temps.",
+   "style": "italic",
+   "syl": 1,
+   "s": 53.789,
+   "e": 53.968,
+   "seg": 19
+  },
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 54.276,
+   "e": 54.492,
+   "seg": 20
+  },
+  {
+   "w": "même",
+   "style": null,
+   "syl": 1,
+   "s": 54.492,
+   "e": 54.707,
+   "seg": 20
+  },
+  {
+   "w": "dans",
+   "style": null,
+   "syl": 1,
+   "s": 54.707,
+   "e": 54.922,
+   "seg": 20
+  },
+  {
+   "w": "ce",
+   "style": null,
+   "syl": 1,
+   "s": 54.922,
+   "e": 55.138,
+   "seg": 20
+  },
+  {
+   "w": "chaos,",
+   "style": null,
+   "syl": 1,
+   "s": 55.138,
+   "e": 55.353,
+   "seg": 20
+  },
+  {
+   "w": "ton",
+   "style": null,
+   "syl": 1,
+   "s": 55.353,
+   "e": 55.569,
+   "seg": 20
+  },
+  {
+   "w": "GPS",
+   "style": null,
+   "syl": 1,
+   "s": 55.569,
+   "e": 55.784,
+   "seg": 20
+  },
+  {
+   "w": "saurait",
+   "style": null,
+   "syl": 2,
+   "s": 55.784,
+   "e": 56.215,
+   "seg": 20
+  },
+  {
+   "w": "encore",
+   "style": null,
+   "syl": 2,
+   "s": 56.215,
+   "e": 56.646,
+   "seg": 20
+  },
+  {
+   "w": "où",
+   "style": null,
+   "syl": 1,
+   "s": 56.646,
+   "e": 56.861,
+   "seg": 20
+  },
+  {
+   "w": "tu",
+   "style": null,
+   "syl": 1,
+   "s": 56.861,
+   "e": 57.076,
+   "seg": 20
+  },
+  {
+   "w": "es.",
+   "style": null,
+   "syl": 1,
+   "s": 57.076,
+   "e": 57.292,
+   "seg": 20
+  },
+  {
+   "w": "Il",
+   "style": null,
+   "syl": 1,
+   "s": 57.553,
+   "e": 57.738,
+   "seg": 21
+  },
+  {
+   "w": "capte",
+   "style": null,
+   "syl": 1,
+   "s": 57.738,
+   "e": 57.923,
+   "seg": 21
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 57.923,
+   "e": 58.108,
+   "seg": 21
+  },
+  {
+   "w": "satellites,",
+   "style": "italic",
+   "syl": 4,
+   "s": 58.108,
+   "e": 58.847,
+   "seg": 21
+  },
+  {
+   "w": "pas",
+   "style": null,
+   "syl": 1,
+   "s": 58.847,
+   "e": 59.032,
+   "seg": 21
+  },
+  {
+   "w": "Internet.",
+   "style": null,
+   "syl": 3,
+   "s": 59.032,
+   "e": 59.586,
+   "seg": 21
+  },
+  {
+   "w": "Le",
+   "style": null,
+   "syl": 1,
+   "s": 59.884,
+   "e": 60.059,
+   "seg": 22
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 60.059,
+   "e": 60.234,
+   "seg": 22
+  },
+  {
+   "w": "fou ?",
+   "style": null,
+   "syl": 1,
+   "s": 60.234,
+   "e": 60.409,
+   "seg": 22
+  },
+  {
+   "w": "Le",
+   "style": null,
+   "syl": 1,
+   "s": 60.631,
+   "e": 60.791,
+   "seg": 23
+  },
+  {
+   "w": "Web,",
+   "style": null,
+   "syl": 1,
+   "s": 60.791,
+   "e": 60.951,
+   "seg": 23
+  },
+  {
+   "w": "ce",
+   "style": null,
+   "syl": 1,
+   "s": 60.951,
+   "e": 61.111,
+   "seg": 23
+  },
+  {
+   "w": "qui",
+   "style": null,
+   "syl": 1,
+   "s": 61.111,
+   "e": 61.271,
+   "seg": 23
+  },
+  {
+   "w": "te",
+   "style": null,
+   "syl": 1,
+   "s": 61.271,
+   "e": 61.431,
+   "seg": 23
+  },
+  {
+   "w": "permet",
+   "style": null,
+   "syl": 2,
+   "s": 61.431,
+   "e": 61.751,
+   "seg": 23
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 61.751,
+   "e": 61.911,
+   "seg": 23
+  },
+  {
+   "w": "surfer,",
+   "style": null,
+   "syl": 2,
+   "s": 61.911,
+   "e": 62.23,
+   "seg": 23
+  },
+  {
+   "w": "n'a",
+   "style": null,
+   "syl": 1,
+   "s": 62.23,
+   "e": 62.39,
+   "seg": 23
+  },
+  {
+   "w": "été",
+   "style": null,
+   "syl": 2,
+   "s": 62.39,
+   "e": 62.71,
+   "seg": 23
+  },
+  {
+   "w": "inventé",
+   "style": null,
+   "syl": 3,
+   "s": 62.71,
+   "e": 63.19,
+   "seg": 23
+  },
+  {
+   "w": "qu'en",
+   "style": null,
+   "syl": 2,
+   "s": 63.19,
+   "e": 63.51,
+   "seg": 23
+  },
+  {
+   "w": "1989.",
+   "style": "italic",
+   "syl": 8,
+   "s": 63.51,
+   "e": 64.789,
+   "seg": 23
+  },
+  {
+   "w": "Avant,",
+   "style": null,
+   "syl": 2,
+   "s": 64.998,
+   "e": 65.356,
+   "seg": 24
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 65.356,
+   "e": 65.536,
+   "seg": 24
+  },
+  {
+   "w": "générations",
+   "style": null,
+   "syl": 4,
+   "s": 65.536,
+   "e": 66.253,
+   "seg": 24
+  },
+  {
+   "w": "entières",
+   "style": null,
+   "syl": 2,
+   "s": 66.253,
+   "e": 66.612,
+   "seg": 24
+  },
+  {
+   "w": "ont",
+   "style": null,
+   "syl": 1,
+   "s": 66.612,
+   "e": 66.791,
+   "seg": 24
+  },
+  {
+   "w": "vécu",
+   "style": null,
+   "syl": 2,
+   "s": 66.791,
+   "e": 67.15,
+   "seg": 24
+  },
+  {
+   "w": "sans",
+   "style": null,
+   "syl": 1,
+   "s": 67.15,
+   "e": 67.329,
+   "seg": 24
+  },
+  {
+   "w": "lui.",
+   "style": null,
+   "syl": 1,
+   "s": 67.329,
+   "e": 67.508,
+   "seg": 24
+  },
+  {
+   "w": "Mais",
+   "style": null,
+   "syl": 1,
+   "s": 67.765,
+   "e": 67.934,
+   "seg": 25
+  },
+  {
+   "w": "aujourd'hui,",
+   "style": null,
+   "syl": 3,
+   "s": 67.934,
+   "e": 68.441,
+   "seg": 25
+  },
+  {
+   "w": "une",
+   "style": null,
+   "syl": 1,
+   "s": 68.441,
+   "e": 68.61,
+   "seg": 25
+  },
+  {
+   "w": "seule",
+   "style": null,
+   "syl": 1,
+   "s": 68.61,
+   "e": 68.779,
+   "seg": 25
+  },
+  {
+   "w": "journée",
+   "style": null,
+   "syl": 2,
+   "s": 68.779,
+   "e": 69.117,
+   "seg": 25
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 69.117,
+   "e": 69.286,
+   "seg": 25
+  },
+  {
+   "w": "coupure",
+   "style": null,
+   "syl": 2,
+   "s": 69.286,
+   "e": 69.624,
+   "seg": 25
+  },
+  {
+   "w": "te",
+   "style": null,
+   "syl": 1,
+   "s": 69.624,
+   "e": 69.793,
+   "seg": 25
+  },
+  {
+   "w": "paraîtrait",
+   "style": null,
+   "syl": 3,
+   "s": 69.793,
+   "e": 70.3,
+   "seg": 25
+  },
+  {
+   "w": "sûrement",
+   "style": null,
+   "syl": 3,
+   "s": 70.3,
+   "e": 70.807,
+   "seg": 25
+  },
+  {
+   "w": "une",
+   "style": null,
+   "syl": 1,
+   "s": 70.807,
+   "e": 70.976,
+   "seg": 25
+  },
+  {
+   "w": "éternité.",
+   "style": "italic",
+   "syl": 4,
+   "s": 70.976,
+   "e": 71.652,
+   "seg": 25
+  },
+  {
+   "w": "Alors",
+   "style": null,
+   "syl": 2,
+   "s": 71.97,
+   "e": 72.269,
+   "seg": 26
+  },
+  {
+   "w": "dis-moi :",
+   "style": null,
+   "syl": 2,
+   "s": 72.269,
+   "e": 72.567,
+   "seg": 26
+  },
+  {
+   "w": "sans",
+   "style": null,
+   "syl": 1,
+   "s": 72.771,
+   "e": 72.95,
+   "seg": 27
+  },
+  {
+   "w": "Internet,",
+   "style": null,
+   "syl": 3,
+   "s": 72.95,
+   "e": 73.486,
+   "seg": 27
+  },
+  {
+   "w": "tu",
+   "style": null,
+   "syl": 1,
+   "s": 73.486,
+   "e": 73.665,
+   "seg": 27
+  },
+  {
+   "w": "tiendrais",
+   "style": null,
+   "syl": 2,
+   "s": 73.665,
+   "e": 74.023,
+   "seg": 27
+  },
+  {
+   "w": "combien",
+   "style": null,
+   "syl": 2,
+   "s": 74.023,
+   "e": 74.381,
+   "seg": 27
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 74.381,
+   "e": 74.56,
+   "seg": 27
+  },
+  {
+   "w": "jours ?",
+   "style": null,
+   "syl": 1,
+   "s": 74.56,
+   "e": 74.739,
+   "seg": 27
+  },
+  {
+   "w": "Envoie",
+   "style": null,
+   "syl": 2,
+   "s": 75.087,
+   "e": 75.401,
+   "seg": 28
+  },
+  {
+   "w": "ça",
+   "style": null,
+   "syl": 1,
+   "s": 75.401,
+   "e": 75.558,
+   "seg": 28
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 75.558,
+   "e": 75.716,
+   "seg": 28
+  },
+  {
+   "w": "quelqu'un",
+   "style": null,
+   "syl": 3,
+   "s": 75.716,
+   "e": 76.188,
+   "seg": 28
+  },
+  {
+   "w": "qui",
+   "style": null,
+   "syl": 1,
+   "s": 76.188,
+   "e": 76.345,
+   "seg": 28
+  },
+  {
+   "w": "ne",
+   "style": null,
+   "syl": 1,
+   "s": 76.345,
+   "e": 76.502,
+   "seg": 28
+  },
+  {
+   "w": "lâche",
+   "style": null,
+   "syl": 1,
+   "s": 76.502,
+   "e": 76.659,
+   "seg": 28
+  },
+  {
+   "w": "jamais",
+   "style": null,
+   "syl": 2,
+   "s": 76.659,
+   "e": 76.974,
+   "seg": 28
+  },
+  {
+   "w": "son",
+   "style": null,
+   "syl": 1,
+   "s": 76.974,
+   "e": 77.131,
+   "seg": 28
+  },
+  {
+   "w": "téléphone,",
+   "style": null,
+   "syl": 4,
+   "s": 77.131,
+   "e": 77.76,
+   "seg": 28
+  },
+  {
+   "w": "et",
+   "style": null,
+   "syl": 1,
+   "s": 77.76,
+   "e": 77.918,
+   "seg": 28
+  },
+  {
+   "w": "abonne-toi",
+   "style": null,
+   "syl": 4,
+   "s": 77.918,
+   "e": 78.547,
+   "seg": 28
+  },
+  {
+   "w": "pour",
+   "style": null,
+   "syl": 1,
+   "s": 78.547,
+   "e": 78.704,
+   "seg": 28
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 78.704,
+   "e": 78.861,
+   "seg": 28
+  },
+  {
+   "w": "prochain",
+   "style": null,
+   "syl": 2,
+   "s": 78.861,
+   "e": 79.176,
+   "seg": 28
+  },
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 79.176,
+   "e": 79.333,
+   "seg": 28
+  },
+  {
+   "w": "si.",
+   "style": null,
+   "syl": 1,
+   "s": 79.333,
+   "e": 79.491,
+   "seg": 28
+  }
+ ]
+}

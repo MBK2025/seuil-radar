@@ -69,5 +69,19 @@
     "voix_id": "3Tp5mYhT9wrfnry9pzvV",
     "credits_elevenlabs": 1682,
     "fichier": "etsi-005-terre-arrete.mp4"
+  },
+  {
+    "numero": 6,
+    "date": "2026-11-30",
+    "slug": "006-internet-coupe",
+    "question": "Et si Internet s'arrêtait partout dans le monde ?",
+    "theme": "technologie et Internet",
+    "duree_s": 80.9,
+    "publie": true,
+    "heure": "18:47",
+    "voix": "Hugo",
+    "voix_id": "3Tp5mYhT9wrfnry9pzvV",
+    "credits_elevenlabs": 1731,
+    "fichier": "etsi-006-internet-coupe.mp4"
   }
 ]

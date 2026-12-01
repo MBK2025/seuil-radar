@@ -83,5 +83,19 @@
     "voix_id": "3Tp5mYhT9wrfnry9pzvV",
     "credits_elevenlabs": 1731,
     "fichier": "etsi-006-internet-coupe.mp4"
+  },
+  {
+    "numero": 7,
+    "date": "2026-12-01",
+    "slug": "007-anneaux-terre",
+    "question": "Et si la Terre avait des anneaux comme Saturne ?",
+    "theme": "espace",
+    "duree_s": 88.5,
+    "publie": true,
+    "heure": "18:47",
+    "voix": "Hugo",
+    "voix_id": "3Tp5mYhT9wrfnry9pzvV",
+    "credits_elevenlabs": 1830,
+    "fichier": "etsi-007-anneaux-terre.mp4"
   }
 ]

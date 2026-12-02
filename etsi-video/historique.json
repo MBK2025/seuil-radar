@@ -97,5 +97,19 @@
     "voix_id": "3Tp5mYhT9wrfnry9pzvV",
     "credits_elevenlabs": 1830,
     "fichier": "etsi-007-anneaux-terre.mp4"
+  },
+  {
+    "numero": 8,
+    "date": "2026-12-02",
+    "slug": "008-volcans-reveil",
+    "question": "Et si tous les volcans se réveillaient en même temps ?",
+    "theme": "Terre et climat",
+    "duree_s": 86.6,
+    "publie": true,
+    "heure": "18:47",
+    "voix": "Hugo",
+    "voix_id": "3Tp5mYhT9wrfnry9pzvV",
+    "credits_elevenlabs": 1850,
+    "fichier": "etsi-008-volcans-reveil.mp4"
   }
 ]

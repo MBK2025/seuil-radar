@@ -111,5 +111,19 @@
     "voix_id": "3Tp5mYhT9wrfnry9pzvV",
     "credits_elevenlabs": 1850,
     "fichier": "etsi-008-volcans-reveil.mp4"
+  },
+  {
+    "numero": 9,
+    "date": "2026-12-05",
+    "slug": "009-asteroide-terre",
+    "question": "Et si un astéroïde de 10 km fonçait sur la Terre ?",
+    "theme": "espace",
+    "duree_s": 78.4,
+    "publie": true,
+    "heure": "18:47",
+    "voix": "Hugo",
+    "voix_id": "3Tp5mYhT9wrfnry9pzvV",
+    "credits_elevenlabs": 1666,
+    "fichier": "etsi-009-asteroide-terre.mp4"
   }
 ]

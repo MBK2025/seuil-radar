@@ -1,0 +1,2173 @@
+{
+ "duration": 86.909388,
+ "words": [
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 0.0,
+   "e": 0.204,
+   "seg": 0
+  },
+  {
+   "w": "si",
+   "style": null,
+   "syl": 1,
+   "s": 0.204,
+   "e": 0.408,
+   "seg": 0
+  },
+  {
+   "w": "tous",
+   "style": null,
+   "syl": 1,
+   "s": 0.408,
+   "e": 0.613,
+   "seg": 0
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 0.613,
+   "e": 0.817,
+   "seg": 0
+  },
+  {
+   "w": "insectes",
+   "style": "italic",
+   "syl": 2,
+   "s": 0.817,
+   "e": 1.225,
+   "seg": 0
+  },
+  {
+   "w": "disparaissaient",
+   "style": null,
+   "syl": 4,
+   "s": 1.225,
+   "e": 2.042,
+   "seg": 0
+  },
+  {
+   "w": "d'un",
+   "style": null,
+   "syl": 1,
+   "s": 2.042,
+   "e": 2.246,
+   "seg": 0
+  },
+  {
+   "w": "coup ?",
+   "style": null,
+   "syl": 1,
+   "s": 2.246,
+   "e": 2.45,
+   "seg": 0
+  },
+  {
+   "w": "En",
+   "style": null,
+   "syl": 1,
+   "s": 2.97,
+   "e": 3.13,
+   "seg": 1
+  },
+  {
+   "w": "ce",
+   "style": null,
+   "syl": 1,
+   "s": 3.13,
+   "e": 3.29,
+   "seg": 1
+  },
+  {
+   "w": "moment,",
+   "style": null,
+   "syl": 2,
+   "s": 3.29,
+   "e": 3.61,
+   "seg": 1
+  },
+  {
+   "w": "on",
+   "style": null,
+   "syl": 1,
+   "s": 3.61,
+   "e": 3.77,
+   "seg": 1
+  },
+  {
+   "w": "estime",
+   "style": null,
+   "syl": 2,
+   "s": 3.77,
+   "e": 4.09,
+   "seg": 1
+  },
+  {
+   "w": "qu'il",
+   "style": null,
+   "syl": 2,
+   "s": 4.09,
+   "e": 4.41,
+   "seg": 1
+  },
+  {
+   "w": "y",
+   "style": null,
+   "syl": 1,
+   "s": 4.41,
+   "e": 4.57,
+   "seg": 1
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 4.57,
+   "e": 4.73,
+   "seg": 1
+  },
+  {
+   "w": "a",
+   "style": null,
+   "syl": 1,
+   "s": 4.73,
+   "e": 4.89,
+   "seg": 1
+  },
+  {
+   "w": "environ",
+   "style": null,
+   "syl": 3,
+   "s": 4.89,
+   "e": 5.37,
+   "seg": 1
+  },
+  {
+   "w": "dix",
+   "style": null,
+   "syl": 1,
+   "s": 5.37,
+   "e": 5.53,
+   "seg": 1
+  },
+  {
+   "w": "milliards",
+   "style": null,
+   "syl": 2,
+   "s": 5.53,
+   "e": 5.85,
+   "seg": 1
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 5.85,
+   "e": 6.01,
+   "seg": 1
+  },
+  {
+   "w": "milliards",
+   "style": "italic",
+   "syl": 2,
+   "s": 6.01,
+   "e": 6.33,
+   "seg": 1
+  },
+  {
+   "w": "sur",
+   "style": null,
+   "syl": 1,
+   "s": 6.33,
+   "e": 6.49,
+   "seg": 1
+  },
+  {
+   "w": "Terre.",
+   "style": null,
+   "syl": 2,
+   "s": 6.49,
+   "e": 6.81,
+   "seg": 1
+  },
+  {
+   "w": "Imagine :",
+   "style": null,
+   "syl": 4,
+   "s": 7.19,
+   "e": 7.705,
+   "seg": 2
+  },
+  {
+   "w": "ils",
+   "style": null,
+   "syl": 1,
+   "s": 8.073,
+   "e": 8.269,
+   "seg": 3
+  },
+  {
+   "w": "s'effacent",
+   "style": null,
+   "syl": 3,
+   "s": 8.269,
+   "e": 8.856,
+   "seg": 3
+  },
+  {
+   "w": "tous,",
+   "style": null,
+   "syl": 1,
+   "s": 8.856,
+   "e": 9.052,
+   "seg": 3
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 9.328,
+   "e": 9.486,
+   "seg": 4
+  },
+  {
+   "w": "une",
+   "style": null,
+   "syl": 1,
+   "s": 9.486,
+   "e": 9.643,
+   "seg": 4
+  },
+  {
+   "w": "seconde.",
+   "style": null,
+   "syl": 3,
+   "s": 9.643,
+   "e": 10.117,
+   "seg": 4
+  },
+  {
+   "w": "Au",
+   "style": null,
+   "syl": 1,
+   "s": 10.636,
+   "e": 10.808,
+   "seg": 5
+  },
+  {
+   "w": "début,",
+   "style": null,
+   "syl": 2,
+   "s": 10.808,
+   "e": 11.151,
+   "seg": 5
+  },
+  {
+   "w": "c'est",
+   "style": null,
+   "syl": 1,
+   "s": 11.151,
+   "e": 11.323,
+   "seg": 5
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 11.323,
+   "e": 11.495,
+   "seg": 5
+  },
+  {
+   "w": "rêve.",
+   "style": null,
+   "syl": 2,
+   "s": 11.495,
+   "e": 11.838,
+   "seg": 5
+  },
+  {
+   "w": "Plus",
+   "style": null,
+   "syl": 1,
+   "s": 12.082,
+   "e": 12.249,
+   "seg": 6
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 12.249,
+   "e": 12.415,
+   "seg": 6
+  },
+  {
+   "w": "moustiques,",
+   "style": null,
+   "syl": 3,
+   "s": 12.415,
+   "e": 12.915,
+   "seg": 6
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 12.915,
+   "e": 13.081,
+   "seg": 6
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 13.081,
+   "e": 13.248,
+   "seg": 6
+  },
+  {
+   "w": "guêpes.",
+   "style": "italic",
+   "syl": 2,
+   "s": 13.248,
+   "e": 13.581,
+   "seg": 6
+  },
+  {
+   "w": "Mais",
+   "style": null,
+   "syl": 1,
+   "s": 13.878,
+   "e": 14.048,
+   "seg": 7
+  },
+  {
+   "w": "très",
+   "style": null,
+   "syl": 1,
+   "s": 14.048,
+   "e": 14.218,
+   "seg": 7
+  },
+  {
+   "w": "vite,",
+   "style": null,
+   "syl": 2,
+   "s": 14.218,
+   "e": 14.558,
+   "seg": 7
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 14.558,
+   "e": 14.728,
+   "seg": 7
+  },
+  {
+   "w": "fleurs",
+   "style": null,
+   "syl": 1,
+   "s": 14.728,
+   "e": 14.898,
+   "seg": 7
+  },
+  {
+   "w": "attendent",
+   "style": null,
+   "syl": 3,
+   "s": 14.898,
+   "e": 15.408,
+   "seg": 7
+  },
+  {
+   "w": "leurs",
+   "style": null,
+   "syl": 1,
+   "s": 15.408,
+   "e": 15.578,
+   "seg": 7
+  },
+  {
+   "w": "pollinisateurs…",
+   "style": null,
+   "syl": 5,
+   "s": 15.578,
+   "e": 16.428,
+   "seg": 7
+  },
+  {
+   "w": "pour",
+   "style": null,
+   "syl": 1,
+   "s": 16.763,
+   "e": 16.952,
+   "seg": 8
+  },
+  {
+   "w": "rien.",
+   "style": null,
+   "syl": 1,
+   "s": 16.952,
+   "e": 17.141,
+   "seg": 8
+  },
+  {
+   "w": "Trois",
+   "style": null,
+   "syl": 1,
+   "s": 17.558,
+   "e": 17.729,
+   "seg": 9
+  },
+  {
+   "w": "cultures",
+   "style": null,
+   "syl": 2,
+   "s": 17.729,
+   "e": 18.073,
+   "seg": 9
+  },
+  {
+   "w": "alimentaires",
+   "style": null,
+   "syl": 4,
+   "s": 18.073,
+   "e": 18.76,
+   "seg": 9
+  },
+  {
+   "w": "sur",
+   "style": null,
+   "syl": 1,
+   "s": 18.76,
+   "e": 18.931,
+   "seg": 9
+  },
+  {
+   "w": "QUATRE",
+   "style": "bold",
+   "syl": 1,
+   "s": 18.931,
+   "e": 19.103,
+   "seg": 9
+  },
+  {
+   "w": "dépendent",
+   "style": null,
+   "syl": 3,
+   "s": 19.103,
+   "e": 19.618,
+   "seg": 9
+  },
+  {
+   "w": "au",
+   "style": null,
+   "syl": 1,
+   "s": 19.618,
+   "e": 19.79,
+   "seg": 9
+  },
+  {
+   "w": "moins",
+   "style": null,
+   "syl": 1,
+   "s": 19.79,
+   "e": 19.962,
+   "seg": 9
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 19.962,
+   "e": 20.134,
+   "seg": 9
+  },
+  {
+   "w": "partie",
+   "style": null,
+   "syl": 2,
+   "s": 20.134,
+   "e": 20.477,
+   "seg": 9
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 20.477,
+   "e": 20.649,
+   "seg": 9
+  },
+  {
+   "w": "pollinisateurs,",
+   "style": null,
+   "syl": 5,
+   "s": 20.649,
+   "e": 21.508,
+   "seg": 9
+  },
+  {
+   "w": "surtout",
+   "style": null,
+   "syl": 2,
+   "s": 21.508,
+   "e": 21.851,
+   "seg": 9
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 21.851,
+   "e": 22.023,
+   "seg": 9
+  },
+  {
+   "w": "insectes.",
+   "style": null,
+   "syl": 3,
+   "s": 22.023,
+   "e": 22.538,
+   "seg": 9
+  },
+  {
+   "w": "Fruits",
+   "style": null,
+   "syl": 1,
+   "s": 22.792,
+   "e": 22.976,
+   "seg": 10
+  },
+  {
+   "w": "et",
+   "style": null,
+   "syl": 1,
+   "s": 22.976,
+   "e": 23.16,
+   "seg": 10
+  },
+  {
+   "w": "légumes",
+   "style": null,
+   "syl": 2,
+   "s": 23.16,
+   "e": 23.528,
+   "seg": 10
+  },
+  {
+   "w": "deviendraient",
+   "style": null,
+   "syl": 3,
+   "s": 23.528,
+   "e": 24.08,
+   "seg": 10
+  },
+  {
+   "w": "probablement",
+   "style": null,
+   "syl": 4,
+   "s": 24.08,
+   "e": 24.815,
+   "seg": 10
+  },
+  {
+   "w": "rares",
+   "style": null,
+   "syl": 1,
+   "s": 24.815,
+   "e": 24.999,
+   "seg": 10
+  },
+  {
+   "w": "et",
+   "style": null,
+   "syl": 1,
+   "s": 24.999,
+   "e": 25.183,
+   "seg": 10
+  },
+  {
+   "w": "hors",
+   "style": null,
+   "syl": 1,
+   "s": 25.183,
+   "e": 25.367,
+   "seg": 10
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 25.367,
+   "e": 25.551,
+   "seg": 10
+  },
+  {
+   "w": "prix.",
+   "style": "italic",
+   "syl": 1,
+   "s": 25.551,
+   "e": 25.735,
+   "seg": 10
+  },
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 26.153,
+   "e": 26.275,
+   "seg": 11
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 26.275,
+   "e": 26.397,
+   "seg": 11
+  },
+  {
+   "w": "chocolat ?",
+   "style": null,
+   "syl": 3,
+   "s": 26.397,
+   "e": 26.763,
+   "seg": 11
+  },
+  {
+   "w": "Le",
+   "style": null,
+   "syl": 1,
+   "s": 27.045,
+   "e": 27.2,
+   "seg": 12
+  },
+  {
+   "w": "cacaoyer",
+   "style": null,
+   "syl": 2,
+   "s": 27.2,
+   "e": 27.511,
+   "seg": 12
+  },
+  {
+   "w": "est",
+   "style": null,
+   "syl": 1,
+   "s": 27.511,
+   "e": 27.667,
+   "seg": 12
+  },
+  {
+   "w": "pollinisé",
+   "style": null,
+   "syl": 4,
+   "s": 27.667,
+   "e": 28.289,
+   "seg": 12
+  },
+  {
+   "w": "par",
+   "style": null,
+   "syl": 1,
+   "s": 28.289,
+   "e": 28.444,
+   "seg": 12
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 28.444,
+   "e": 28.6,
+   "seg": 12
+  },
+  {
+   "w": "moucherons",
+   "style": null,
+   "syl": 3,
+   "s": 28.6,
+   "e": 29.067,
+   "seg": 12
+  },
+  {
+   "w": "pas",
+   "style": null,
+   "syl": 1,
+   "s": 29.067,
+   "e": 29.222,
+   "seg": 12
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 29.222,
+   "e": 29.378,
+   "seg": 12
+  },
+  {
+   "w": "gros",
+   "style": null,
+   "syl": 1,
+   "s": 29.378,
+   "e": 29.533,
+   "seg": 12
+  },
+  {
+   "w": "qu'une",
+   "style": null,
+   "syl": 2,
+   "s": 29.533,
+   "e": 29.844,
+   "seg": 12
+  },
+  {
+   "w": "tête",
+   "style": null,
+   "syl": 1,
+   "s": 29.844,
+   "e": 30.0,
+   "seg": 12
+  },
+  {
+   "w": "d'épingle.",
+   "style": null,
+   "syl": 3,
+   "s": 30.0,
+   "e": 30.466,
+   "seg": 12
+  },
+  {
+   "w": "Sans",
+   "style": null,
+   "syl": 1,
+   "s": 30.696,
+   "e": 30.929,
+   "seg": 13
+  },
+  {
+   "w": "eux,",
+   "style": null,
+   "syl": 1,
+   "s": 30.929,
+   "e": 31.162,
+   "seg": 13
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 31.417,
+   "e": 31.527,
+   "seg": 14
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 31.527,
+   "e": 31.638,
+   "seg": 14
+  },
+  {
+   "w": "chocolat.",
+   "style": "italic",
+   "syl": 3,
+   "s": 31.638,
+   "e": 31.969,
+   "seg": 14
+  },
+  {
+   "w": "Ensuite,",
+   "style": null,
+   "syl": 3,
+   "s": 32.408,
+   "e": 32.944,
+   "seg": 15
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 33.157,
+   "e": 33.307,
+   "seg": 16
+  },
+  {
+   "w": "oiseaux.",
+   "style": null,
+   "syl": 2,
+   "s": 33.307,
+   "e": 33.608,
+   "seg": 16
+  },
+  {
+   "w": "Ceux",
+   "style": null,
+   "syl": 1,
+   "s": 33.912,
+   "e": 34.093,
+   "seg": 17
+  },
+  {
+   "w": "qui",
+   "style": null,
+   "syl": 1,
+   "s": 34.093,
+   "e": 34.273,
+   "seg": 17
+  },
+  {
+   "w": "mangent",
+   "style": null,
+   "syl": 2,
+   "s": 34.273,
+   "e": 34.634,
+   "seg": 17
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 34.634,
+   "e": 34.814,
+   "seg": 17
+  },
+  {
+   "w": "insectes",
+   "style": null,
+   "syl": 2,
+   "s": 34.814,
+   "e": 35.175,
+   "seg": 17
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 35.175,
+   "e": 35.355,
+   "seg": 17
+  },
+  {
+   "w": "avalent",
+   "style": null,
+   "syl": 3,
+   "s": 35.355,
+   "e": 35.896,
+   "seg": 17
+  },
+  {
+   "w": "400",
+   "style": null,
+   "syl": 3,
+   "s": 35.896,
+   "e": 36.437,
+   "seg": 17
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 36.437,
+   "e": 36.617,
+   "seg": 17
+  },
+  {
+   "w": "500",
+   "style": null,
+   "syl": 2,
+   "s": 36.617,
+   "e": 36.978,
+   "seg": 17
+  },
+  {
+   "w": "millions",
+   "style": null,
+   "syl": 2,
+   "s": 36.978,
+   "e": 37.339,
+   "seg": 17
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 37.339,
+   "e": 37.519,
+   "seg": 17
+  },
+  {
+   "w": "tonnes",
+   "style": null,
+   "syl": 1,
+   "s": 37.519,
+   "e": 37.7,
+   "seg": 17
+  },
+  {
+   "w": "par",
+   "style": null,
+   "syl": 1,
+   "s": 37.7,
+   "e": 37.88,
+   "seg": 17
+  },
+  {
+   "w": "an.",
+   "style": "italic",
+   "syl": 1,
+   "s": 37.88,
+   "e": 38.06,
+   "seg": 17
+  },
+  {
+   "w": "Leur",
+   "style": null,
+   "syl": 1,
+   "s": 38.325,
+   "e": 38.503,
+   "seg": 18
+  },
+  {
+   "w": "garde-manger",
+   "style": null,
+   "syl": 4,
+   "s": 38.503,
+   "e": 39.212,
+   "seg": 18
+  },
+  {
+   "w": "est",
+   "style": null,
+   "syl": 1,
+   "s": 39.212,
+   "e": 39.39,
+   "seg": 18
+  },
+  {
+   "w": "vide.",
+   "style": null,
+   "syl": 2,
+   "s": 39.39,
+   "e": 39.745,
+   "seg": 18
+  },
+  {
+   "w": "Puis",
+   "style": null,
+   "syl": 1,
+   "s": 40.088,
+   "e": 40.251,
+   "seg": 19
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 40.251,
+   "e": 40.415,
+   "seg": 19
+  },
+  {
+   "w": "déchets",
+   "style": null,
+   "syl": 2,
+   "s": 40.415,
+   "e": 40.741,
+   "seg": 19
+  },
+  {
+   "w": "s'accumulent :",
+   "style": null,
+   "syl": 4,
+   "s": 40.741,
+   "e": 41.394,
+   "seg": 19
+  },
+  {
+   "w": "feuilles",
+   "style": null,
+   "syl": 1,
+   "s": 41.64,
+   "e": 41.847,
+   "seg": 20
+  },
+  {
+   "w": "mortes,",
+   "style": null,
+   "syl": 2,
+   "s": 41.847,
+   "e": 42.261,
+   "seg": 20
+  },
+  {
+   "w": "bois",
+   "style": null,
+   "syl": 1,
+   "s": 42.261,
+   "e": 42.469,
+   "seg": 20
+  },
+  {
+   "w": "mort,",
+   "style": null,
+   "syl": 1,
+   "s": 42.469,
+   "e": 42.676,
+   "seg": 20
+  },
+  {
+   "w": "bouses.",
+   "style": "italic",
+   "syl": 2,
+   "s": 42.676,
+   "e": 43.09,
+   "seg": 20
+  },
+  {
+   "w": "La",
+   "style": null,
+   "syl": 1,
+   "s": 43.21,
+   "e": 43.353,
+   "seg": 21
+  },
+  {
+   "w": "preuve :",
+   "style": null,
+   "syl": 2,
+   "s": 43.353,
+   "e": 43.64,
+   "seg": 21
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 43.961,
+   "e": 44.083,
+   "seg": 21
+  },
+  {
+   "w": "Australie,",
+   "style": null,
+   "syl": 3,
+   "s": 44.083,
+   "e": 44.452,
+   "seg": 21
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 44.669,
+   "e": 44.863,
+   "seg": 22
+  },
+  {
+   "w": "bousiers",
+   "style": null,
+   "syl": 2,
+   "s": 44.863,
+   "e": 45.253,
+   "seg": 22
+  },
+  {
+   "w": "locaux",
+   "style": null,
+   "syl": 2,
+   "s": 45.253,
+   "e": 45.642,
+   "seg": 22
+  },
+  {
+   "w": "n'arrivaient",
+   "style": null,
+   "syl": 3,
+   "s": 45.642,
+   "e": 46.226,
+   "seg": 22
+  },
+  {
+   "w": "pas",
+   "style": null,
+   "syl": 1,
+   "s": 46.226,
+   "e": 46.421,
+   "seg": 22
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 46.421,
+   "e": 46.616,
+   "seg": 22
+  },
+  {
+   "w": "recycler",
+   "style": null,
+   "syl": 3,
+   "s": 46.616,
+   "e": 47.2,
+   "seg": 22
+  },
+  {
+   "w": "la",
+   "style": null,
+   "syl": 1,
+   "s": 47.2,
+   "e": 47.395,
+   "seg": 22
+  },
+  {
+   "w": "bouse",
+   "style": null,
+   "syl": 1,
+   "s": 47.395,
+   "e": 47.59,
+   "seg": 22
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 47.59,
+   "e": 47.784,
+   "seg": 22
+  },
+  {
+   "w": "vaches.",
+   "style": null,
+   "syl": 2,
+   "s": 47.784,
+   "e": 48.174,
+   "seg": 22
+  },
+  {
+   "w": "Une",
+   "style": null,
+   "syl": 1,
+   "s": 48.397,
+   "e": 48.629,
+   "seg": 23
+  },
+  {
+   "w": "seule",
+   "style": null,
+   "syl": 1,
+   "s": 48.629,
+   "e": 48.86,
+   "seg": 23
+  },
+  {
+   "w": "vache",
+   "style": null,
+   "syl": 1,
+   "s": 48.86,
+   "e": 49.092,
+   "seg": 23
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 49.092,
+   "e": 49.324,
+   "seg": 23
+  },
+  {
+   "w": "produit",
+   "style": null,
+   "syl": 2,
+   "s": 49.324,
+   "e": 49.787,
+   "seg": 23
+  },
+  {
+   "w": "dix",
+   "style": null,
+   "syl": 1,
+   "s": 49.787,
+   "e": 50.018,
+   "seg": 23
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 50.018,
+   "e": 50.25,
+   "seg": 23
+  },
+  {
+   "w": "douze",
+   "style": null,
+   "syl": 1,
+   "s": 50.25,
+   "e": 50.481,
+   "seg": 23
+  },
+  {
+   "w": "par",
+   "style": null,
+   "syl": 1,
+   "s": 50.481,
+   "e": 50.713,
+   "seg": 23
+  },
+  {
+   "w": "jour.",
+   "style": "italic",
+   "syl": 1,
+   "s": 50.713,
+   "e": 50.944,
+   "seg": 23
+  },
+  {
+   "w": "Les",
+   "style": null,
+   "syl": 1,
+   "s": 51.302,
+   "e": 51.501,
+   "seg": 24
+  },
+  {
+   "w": "champs",
+   "style": null,
+   "syl": 1,
+   "s": 51.501,
+   "e": 51.699,
+   "seg": 24
+  },
+  {
+   "w": "étouffaient,",
+   "style": null,
+   "syl": 3,
+   "s": 51.699,
+   "e": 52.294,
+   "seg": 24
+  },
+  {
+   "w": "et",
+   "style": null,
+   "syl": 1,
+   "s": 52.502,
+   "e": 52.644,
+   "seg": 25
+  },
+  {
+   "w": "il",
+   "style": null,
+   "syl": 1,
+   "s": 52.644,
+   "e": 52.786,
+   "seg": 25
+  },
+  {
+   "w": "a",
+   "style": null,
+   "syl": 1,
+   "s": 52.786,
+   "e": 52.928,
+   "seg": 25
+  },
+  {
+   "w": "fallu",
+   "style": null,
+   "syl": 2,
+   "s": 52.928,
+   "e": 53.211,
+   "seg": 25
+  },
+  {
+   "w": "importer",
+   "style": null,
+   "syl": 3,
+   "s": 53.211,
+   "e": 53.636,
+   "seg": 25
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 53.636,
+   "e": 53.778,
+   "seg": 25
+  },
+  {
+   "w": "bousiers",
+   "style": null,
+   "syl": 2,
+   "s": 53.778,
+   "e": 54.061,
+   "seg": 25
+  },
+  {
+   "w": "venus",
+   "style": null,
+   "syl": 2,
+   "s": 54.061,
+   "e": 54.345,
+   "seg": 25
+  },
+  {
+   "w": "d'ailleurs.",
+   "style": null,
+   "syl": 2,
+   "s": 54.345,
+   "e": 54.628,
+   "seg": 25
+  },
+  {
+   "w": "Sans",
+   "style": null,
+   "syl": 1,
+   "s": 54.964,
+   "e": 55.132,
+   "seg": 26
+  },
+  {
+   "w": "insectes,",
+   "style": null,
+   "syl": 3,
+   "s": 55.132,
+   "e": 55.635,
+   "seg": 26
+  },
+  {
+   "w": "les",
+   "style": null,
+   "syl": 1,
+   "s": 55.635,
+   "e": 55.803,
+   "seg": 26
+  },
+  {
+   "w": "scientifiques",
+   "style": null,
+   "syl": 4,
+   "s": 55.803,
+   "e": 56.475,
+   "seg": 26
+  },
+  {
+   "w": "pensent",
+   "style": null,
+   "syl": 2,
+   "s": 56.475,
+   "e": 56.811,
+   "seg": 26
+  },
+  {
+   "w": "que",
+   "style": null,
+   "syl": 1,
+   "s": 56.811,
+   "e": 56.979,
+   "seg": 26
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 56.979,
+   "e": 57.147,
+   "seg": 26
+  },
+  {
+   "w": "écosystèmes",
+   "style": null,
+   "syl": 4,
+   "s": 57.147,
+   "e": 57.818,
+   "seg": 26
+  },
+  {
+   "w": "entiers",
+   "style": null,
+   "syl": 2,
+   "s": 57.818,
+   "e": 58.154,
+   "seg": 26
+  },
+  {
+   "w": "pourraient",
+   "style": null,
+   "syl": 2,
+   "s": 58.154,
+   "e": 58.49,
+   "seg": 26
+  },
+  {
+   "w": "s'effondrer.",
+   "style": "italic",
+   "syl": 3,
+   "s": 58.49,
+   "e": 58.994,
+   "seg": 26
+  },
+  {
+   "w": "Petit",
+   "style": null,
+   "syl": 2,
+   "s": 59.427,
+   "e": 59.697,
+   "seg": 27
+  },
+  {
+   "w": "rebondissement :",
+   "style": null,
+   "syl": 5,
+   "s": 59.697,
+   "e": 60.372,
+   "seg": 27
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 60.553,
+   "e": 60.763,
+   "seg": 28
+  },
+  {
+   "w": "blé,",
+   "style": null,
+   "syl": 1,
+   "s": 60.763,
+   "e": 60.973,
+   "seg": 28
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 60.973,
+   "e": 61.184,
+   "seg": 28
+  },
+  {
+   "w": "riz",
+   "style": null,
+   "syl": 1,
+   "s": 61.184,
+   "e": 61.394,
+   "seg": 28
+  },
+  {
+   "w": "et",
+   "style": null,
+   "syl": 1,
+   "s": 61.394,
+   "e": 61.605,
+   "seg": 28
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 61.605,
+   "e": 61.815,
+   "seg": 28
+  },
+  {
+   "w": "maïs,",
+   "style": null,
+   "syl": 1,
+   "s": 61.815,
+   "e": 62.025,
+   "seg": 28
+  },
+  {
+   "w": "eux,",
+   "style": null,
+   "syl": 1,
+   "s": 62.025,
+   "e": 62.236,
+   "seg": 28
+  },
+  {
+   "w": "sont",
+   "style": null,
+   "syl": 1,
+   "s": 62.236,
+   "e": 62.446,
+   "seg": 28
+  },
+  {
+   "w": "pollinisés",
+   "style": null,
+   "syl": 4,
+   "s": 62.446,
+   "e": 63.288,
+   "seg": 28
+  },
+  {
+   "w": "par",
+   "style": null,
+   "syl": 1,
+   "s": 63.288,
+   "e": 63.498,
+   "seg": 28
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 63.498,
+   "e": 63.708,
+   "seg": 28
+  },
+  {
+   "w": "vent.",
+   "style": "italic",
+   "syl": 1,
+   "s": 63.708,
+   "e": 63.919,
+   "seg": 28
+  },
+  {
+   "w": "Tu",
+   "style": null,
+   "syl": 1,
+   "s": 64.202,
+   "e": 64.373,
+   "seg": 29
+  },
+  {
+   "w": "ne",
+   "style": null,
+   "syl": 1,
+   "s": 64.373,
+   "e": 64.543,
+   "seg": 29
+  },
+  {
+   "w": "mourrais",
+   "style": null,
+   "syl": 2,
+   "s": 64.543,
+   "e": 64.884,
+   "seg": 29
+  },
+  {
+   "w": "probablement",
+   "style": null,
+   "syl": 4,
+   "s": 64.884,
+   "e": 65.567,
+   "seg": 29
+  },
+  {
+   "w": "pas",
+   "style": null,
+   "syl": 1,
+   "s": 65.567,
+   "e": 65.738,
+   "seg": 29
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 65.738,
+   "e": 65.908,
+   "seg": 29
+  },
+  {
+   "w": "faim…",
+   "style": null,
+   "syl": 1,
+   "s": 65.908,
+   "e": 66.079,
+   "seg": 29
+  },
+  {
+   "w": "mais",
+   "style": null,
+   "syl": 1,
+   "s": 66.079,
+   "e": 66.249,
+   "seg": 29
+  },
+  {
+   "w": "ton",
+   "style": null,
+   "syl": 1,
+   "s": 66.249,
+   "e": 66.42,
+   "seg": 29
+  },
+  {
+   "w": "assiette",
+   "style": null,
+   "syl": 2,
+   "s": 66.42,
+   "e": 66.761,
+   "seg": 29
+  },
+  {
+   "w": "serait",
+   "style": null,
+   "syl": 2,
+   "s": 66.761,
+   "e": 67.102,
+   "seg": 29
+  },
+  {
+   "w": "bien",
+   "style": null,
+   "syl": 1,
+   "s": 67.102,
+   "e": 67.273,
+   "seg": 29
+  },
+  {
+   "w": "triste.",
+   "style": null,
+   "syl": 2,
+   "s": 67.273,
+   "e": 67.614,
+   "seg": 29
+  },
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 67.96,
+   "e": 68.106,
+   "seg": 30
+  },
+  {
+   "w": "voilà",
+   "style": null,
+   "syl": 2,
+   "s": 68.106,
+   "e": 68.397,
+   "seg": 30
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 68.397,
+   "e": 68.543,
+   "seg": 30
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 68.543,
+   "e": 68.689,
+   "seg": 30
+  },
+  {
+   "w": "flippant :",
+   "style": null,
+   "syl": 2,
+   "s": 68.689,
+   "e": 68.98,
+   "seg": 30
+  },
+  {
+   "w": "ce",
+   "style": null,
+   "syl": 1,
+   "s": 69.323,
+   "e": 69.473,
+   "seg": 31
+  },
+  {
+   "w": "n'est",
+   "style": null,
+   "syl": 1,
+   "s": 69.473,
+   "e": 69.623,
+   "seg": 31
+  },
+  {
+   "w": "pas",
+   "style": null,
+   "syl": 1,
+   "s": 69.623,
+   "e": 69.773,
+   "seg": 31
+  },
+  {
+   "w": "qu'une",
+   "style": null,
+   "syl": 2,
+   "s": 69.773,
+   "e": 70.072,
+   "seg": 31
+  },
+  {
+   "w": "question.",
+   "style": null,
+   "syl": 2,
+   "s": 70.072,
+   "e": 70.372,
+   "seg": 31
+  },
+  {
+   "w": "En",
+   "style": null,
+   "syl": 1,
+   "s": 70.658,
+   "e": 70.83,
+   "seg": 32
+  },
+  {
+   "w": "Allemagne,",
+   "style": null,
+   "syl": 4,
+   "s": 70.83,
+   "e": 71.519,
+   "seg": 32
+  },
+  {
+   "w": "dans",
+   "style": null,
+   "syl": 1,
+   "s": 71.519,
+   "e": 71.692,
+   "seg": 32
+  },
+  {
+   "w": "63",
+   "style": null,
+   "syl": 4,
+   "s": 71.692,
+   "e": 72.381,
+   "seg": 32
+  },
+  {
+   "w": "réserves",
+   "style": null,
+   "syl": 2,
+   "s": 72.381,
+   "e": 72.726,
+   "seg": 32
+  },
+  {
+   "w": "naturelles,",
+   "style": null,
+   "syl": 4,
+   "s": 72.726,
+   "e": 73.416,
+   "seg": 32
+  },
+  {
+   "w": "la",
+   "style": null,
+   "syl": 1,
+   "s": 73.416,
+   "e": 73.588,
+   "seg": 32
+  },
+  {
+   "w": "masse",
+   "style": null,
+   "syl": 1,
+   "s": 73.588,
+   "e": 73.76,
+   "seg": 32
+  },
+  {
+   "w": "d'insectes",
+   "style": null,
+   "syl": 2,
+   "s": 73.76,
+   "e": 74.105,
+   "seg": 32
+  },
+  {
+   "w": "volants",
+   "style": null,
+   "syl": 2,
+   "s": 74.105,
+   "e": 74.45,
+   "seg": 32
+  },
+  {
+   "w": "a",
+   "style": null,
+   "syl": 1,
+   "s": 74.45,
+   "e": 74.622,
+   "seg": 32
+  },
+  {
+   "w": "chuté",
+   "style": null,
+   "syl": 2,
+   "s": 74.622,
+   "e": 74.967,
+   "seg": 32
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 74.967,
+   "e": 75.139,
+   "seg": 32
+  },
+  {
+   "w": "plus",
+   "style": null,
+   "syl": 1,
+   "s": 75.139,
+   "e": 75.312,
+   "seg": 32
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 75.312,
+   "e": 75.484,
+   "seg": 32
+  },
+  {
+   "w": "75",
+   "style": "bold",
+   "syl": 5,
+   "s": 75.484,
+   "e": 76.346,
+   "seg": 32
+  },
+  {
+   "w": "%",
+   "style": null,
+   "syl": 2,
+   "s": 76.346,
+   "e": 76.691,
+   "seg": 32
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 76.691,
+   "e": 76.863,
+   "seg": 32
+  },
+  {
+   "w": "27",
+   "style": null,
+   "syl": 2,
+   "s": 76.863,
+   "e": 77.208,
+   "seg": 32
+  },
+  {
+   "w": "ans.",
+   "style": null,
+   "syl": 1,
+   "s": 77.208,
+   "e": 77.38,
+   "seg": 32
+  },
+  {
+   "w": "Alors",
+   "style": null,
+   "syl": 2,
+   "s": 77.744,
+   "e": 78.018,
+   "seg": 33
+  },
+  {
+   "w": "la",
+   "style": null,
+   "syl": 1,
+   "s": 78.018,
+   "e": 78.155,
+   "seg": 33
+  },
+  {
+   "w": "prochaine",
+   "style": null,
+   "syl": 2,
+   "s": 78.155,
+   "e": 78.428,
+   "seg": 33
+  },
+  {
+   "w": "fois",
+   "style": null,
+   "syl": 1,
+   "s": 78.428,
+   "e": 78.565,
+   "seg": 33
+  },
+  {
+   "w": "qu'une",
+   "style": null,
+   "syl": 2,
+   "s": 78.565,
+   "e": 78.839,
+   "seg": 33
+  },
+  {
+   "w": "abeille",
+   "style": null,
+   "syl": 2,
+   "s": 78.839,
+   "e": 79.112,
+   "seg": 33
+  },
+  {
+   "w": "passe",
+   "style": null,
+   "syl": 1,
+   "s": 79.112,
+   "e": 79.249,
+   "seg": 33
+  },
+  {
+   "w": "près",
+   "style": null,
+   "syl": 1,
+   "s": 79.249,
+   "e": 79.386,
+   "seg": 33
+  },
+  {
+   "w": "de",
+   "style": null,
+   "syl": 1,
+   "s": 79.386,
+   "e": 79.522,
+   "seg": 33
+  },
+  {
+   "w": "toi,",
+   "style": null,
+   "syl": 1,
+   "s": 79.522,
+   "e": 79.659,
+   "seg": 33
+  },
+  {
+   "w": "laisse-la",
+   "style": null,
+   "syl": 3,
+   "s": 79.858,
+   "e": 80.293,
+   "seg": 34
+  },
+  {
+   "w": "bosser.",
+   "style": "italic",
+   "syl": 2,
+   "s": 80.293,
+   "e": 80.583,
+   "seg": 34
+  },
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 80.935,
+   "e": 81.106,
+   "seg": 35
+  },
+  {
+   "w": "toi,",
+   "style": null,
+   "syl": 1,
+   "s": 81.106,
+   "e": 81.278,
+   "seg": 35
+  },
+  {
+   "w": "tu",
+   "style": null,
+   "syl": 1,
+   "s": 81.5,
+   "e": 81.639,
+   "seg": 36
+  },
+  {
+   "w": "sauverais",
+   "style": null,
+   "syl": 3,
+   "s": 81.639,
+   "e": 82.056,
+   "seg": 36
+  },
+  {
+   "w": "quel",
+   "style": null,
+   "syl": 1,
+   "s": 82.056,
+   "e": 82.196,
+   "seg": 36
+  },
+  {
+   "w": "insecte",
+   "style": null,
+   "syl": 2,
+   "s": 82.196,
+   "e": 82.474,
+   "seg": 36
+  },
+  {
+   "w": "en",
+   "style": null,
+   "syl": 1,
+   "s": 82.474,
+   "e": 82.613,
+   "seg": 36
+  },
+  {
+   "w": "premier ?",
+   "style": null,
+   "syl": 2,
+   "s": 82.613,
+   "e": 82.891,
+   "seg": 36
+  },
+  {
+   "w": "Envoie",
+   "style": null,
+   "syl": 2,
+   "s": 83.173,
+   "e": 83.472,
+   "seg": 37
+  },
+  {
+   "w": "ça",
+   "style": null,
+   "syl": 1,
+   "s": 83.472,
+   "e": 83.621,
+   "seg": 37
+  },
+  {
+   "w": "à",
+   "style": null,
+   "syl": 1,
+   "s": 83.621,
+   "e": 83.771,
+   "seg": 37
+  },
+  {
+   "w": "quelqu'un",
+   "style": null,
+   "syl": 3,
+   "s": 83.771,
+   "e": 84.219,
+   "seg": 37
+  },
+  {
+   "w": "qui",
+   "style": null,
+   "syl": 1,
+   "s": 84.219,
+   "e": 84.369,
+   "seg": 37
+  },
+  {
+   "w": "a",
+   "style": null,
+   "syl": 1,
+   "s": 84.369,
+   "e": 84.518,
+   "seg": 37
+  },
+  {
+   "w": "peur",
+   "style": null,
+   "syl": 1,
+   "s": 84.518,
+   "e": 84.668,
+   "seg": 37
+  },
+  {
+   "w": "des",
+   "style": null,
+   "syl": 1,
+   "s": 84.668,
+   "e": 84.817,
+   "seg": 37
+  },
+  {
+   "w": "abeilles,",
+   "style": null,
+   "syl": 3,
+   "s": 84.817,
+   "e": 85.265,
+   "seg": 37
+  },
+  {
+   "w": "et",
+   "style": null,
+   "syl": 1,
+   "s": 85.265,
+   "e": 85.415,
+   "seg": 37
+  },
+  {
+   "w": "abonne-toi",
+   "style": null,
+   "syl": 4,
+   "s": 85.415,
+   "e": 86.013,
+   "seg": 37
+  },
+  {
+   "w": "pour",
+   "style": null,
+   "syl": 1,
+   "s": 86.013,
+   "e": 86.162,
+   "seg": 37
+  },
+  {
+   "w": "le",
+   "style": null,
+   "syl": 1,
+   "s": 86.162,
+   "e": 86.312,
+   "seg": 37
+  },
+  {
+   "w": "prochain",
+   "style": null,
+   "syl": 2,
+   "s": 86.312,
+   "e": 86.61,
+   "seg": 37
+  },
+  {
+   "w": "Et",
+   "style": null,
+   "syl": 1,
+   "s": 86.61,
+   "e": 86.76,
+   "seg": 37
+  },
+  {
+   "w": "si.",
+   "style": null,
+   "syl": 1,
+   "s": 86.76,
+   "e": 86.909,
+   "seg": 37
+  }
+ ]
+}

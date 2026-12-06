@@ -125,5 +125,19 @@
     "voix_id": "3Tp5mYhT9wrfnry9pzvV",
     "credits_elevenlabs": 1666,
     "fichier": "etsi-009-asteroide-terre.mp4"
+  },
+  {
+    "numero": 10,
+    "date": "2026-12-06",
+    "slug": "010-insectes-disparus",
+    "question": "Et si tous les insectes disparaissaient ?",
+    "theme": "animaux et nature",
+    "duree_s": 88.3,
+    "publie": true,
+    "heure": "18:47",
+    "voix": "Hugo",
+    "voix_id": "3Tp5mYhT9wrfnry9pzvV",
+    "credits_elevenlabs": 1835,
+    "fichier": "etsi-010-insectes-disparus.mp4"
   }
 ]

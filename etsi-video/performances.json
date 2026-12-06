@@ -1,38 +1,51 @@
 {
-  "maj": "2026-11-29",
-  "videos_mesurees": 2,
-  "statut": "échantillon trop petit (2 vidéos mesurées sur 4 publiées) : aucune conclusion ferme, seulement des tests",
+  "maj": "2026-12-06",
+  "videos_mesurees": 8,
+  "statut": "échantillon trop petit (8 vidéos mesurées sur 9 publiées, n°10 du 06/12 pas encore remontée) : aucune conclusion ferme, seulement des tests",
   "themes_qui_marchent": [],
   "themes_a_eviter": [],
   "plage_horaire_recommandee": null,
   "voix_recommandee": null,
+  "tendances_a_tester": [
+    "Les 3 meilleures vidéos (610-644 vues) sont toutes des scénarios « planète Terre / physique » (Terre qui s'arrête, glace qui fond, trou à travers la Terre) ; les 3 vidéos « espace » font 241-346 vues. Tendance seulement : programmer 2-3 sujets « Terre / physique » cette semaine pour vérifier.",
+    "La meilleure vidéo (n°5, 644 vues) est la seule publiée vers 12 h 23 (heure de Paris) ; les autres sont vers 15 h-19 h. Tester 2-3 publications entre 12:00 et 13:00 pour comparer.",
+    "Les vues baissent depuis le 28/11 (241-346 vues contre ~610 pour les n°2, 3 et 5) ; les vidéos récentes ont eu moins de jours pour cumuler des vues : à revérifier dimanche prochain."
+  ],
   "conseils_accroche": [
-    "TEST (échantillon trop petit) : les 2 vidéos mesurées font ~610 vues chacune avec 0 partage — finir par une question qui pousse à identifier un ami (« Envoie ça à quelqu'un qui… ») pour tester l'effet sur les partages",
-    "TEST : les 2 vidéos durent 79-82 s ; essayer une version plus courte (45-60 s) pour comparer, le temps de visionnage n'étant pas disponible dans Metricool",
-    "TEST : annoncer dès la 1re seconde le chiffre le plus choc (ex. « +65 mètres ») plutôt que la question seule, et comparer les vues"
+    "TEST : seulement 2 partages sur 3 259 vues cumulées — finir par une incitation au partage (« Envoie ça à quelqu'un qui… ») sur quelques vidéos et comparer les partages",
+    "TEST : toutes les vidéos durent 78-88 s (taux de visionnage complet et temps moyen non disponibles dans Metricool) ; essayer 2 vidéos de 45-60 s",
+    "TEST : les 3 meilleures mettent « tu » au cœur du scénario ou un chiffre concret en légende (« +65 mètres », « 1000 km/h », « 38 minutes ») ; ouvrir la vidéo sur ce chiffre choc dès la 1re seconde"
   ],
   "idees_sujets": [
-    "Et si les humains pouvaient faire la photosynthèse ?",
+    "Et si la Terre tournait deux fois plus vite ?",
+    "Et si la Terre perdait son champ magnétique ?",
+    "Et si tous les océans s'évaporaient d'un coup ?",
     "Et si la gravité doublait d'un coup ?",
-    "Et si on ne dormait plus jamais ?",
-    "Et si Internet s'arrêtait dans le monde entier pendant une semaine ?",
-    "Et si un astéroïde de 10 km fonçait vers Paris ?",
-    "Et si la Terre avait des anneaux comme Saturne ?",
-    "Et si tous les insectes disparaissaient ?",
-    "Et si tu tombais dans un trou noir ?",
-    "Et si l'oxygène de l'air doublait ?",
-    "Et si tous les volcans entraient en éruption en même temps ?"
+    "Et si la Terre était creuse ?",
+    "Et si la Terre était deux fois plus grosse ?",
+    "Et si la Terre n'était plus inclinée et qu'il n'y avait plus de saisons ?",
+    "Et si la Terre perdait son atmosphère en une seconde ?",
+    "Et si la Lune était deux fois plus proche ?",
+    "Et si tous les humains sautaient en même temps ?"
   ],
-  "vues_30j": 1218,
-  "vues_30j_note": "somme des vues des vidéos remontées par Metricool (n°2 et n°3) ; les n°4 et n°5 ne sont pas encore remontées ; objectif rémunération 100 000",
-  "abonnes_gagnes_7j": -8,
-  "abonnes_gagnes_30j": -67,
-  "abonnes_actuels": 60550,
+  "vues_30j": 3259,
+  "vues_30j_note": "somme des vues des 8 vidéos Et si remontées par Metricool (n°2 à n°9) ; la métrique compte « vues de la période » renvoie 0 ; objectif rémunération 100 000",
+  "vues_semaine": 1140,
+  "vues_semaine_note": "vidéos publiées du 30/11 au 06/12 (n°6 à n°9 ; n°10 non disponible)",
+  "abonnes_gagnes_7j": -16,
+  "abonnes_gagnes_30j": -73,
+  "abonnes_actuels": 60530,
+  "abonnes_note": "dernier relevé Metricool le 04/12",
   "detail": [
     {"numero": 1, "date": "2026-11-24", "question": "Et si la Lune disparaissait ?", "vues": null, "engagement": null, "visionnage_moyen_s": null, "note": "non publiée"},
-    {"numero": 2, "date": "2026-11-25", "question": "Et si tu creusais un trou à travers la Terre et que tu sautais dedans ?", "vues": 611, "likes": 45, "commentaires": 0, "partages": 0, "engagement": 0.0736, "visionnage_moyen_s": null},
-    {"numero": 3, "date": "2026-11-26", "question": "Et si toute la glace de la Terre fondait ?", "vues": 607, "likes": 46, "commentaires": 1, "partages": 0, "engagement": 0.0774, "visionnage_moyen_s": null},
-    {"numero": 4, "date": "2026-11-28", "question": "Et si le Soleil s'éteignait d'un coup ?", "vues": null, "engagement": null, "visionnage_moyen_s": null, "note": "non disponible dans Metricool (pas encore remontée)"},
-    {"numero": 5, "date": "2026-11-29", "question": "Et si la Terre s'arrêtait de tourner ?", "vues": null, "engagement": null, "visionnage_moyen_s": null, "note": "non disponible dans Metricool (publiée le jour même)"}
+    {"numero": 2, "date": "2026-11-25", "question": "Et si tu creusais un trou à travers la Terre et que tu sautais dedans ?", "theme": "physique / Terre", "vues": 613, "likes": 45, "commentaires": 0, "partages": 0, "engagement": 0.0734, "visionnage_moyen_s": null},
+    {"numero": 3, "date": "2026-11-26", "question": "Et si toute la glace de la Terre fondait ?", "theme": "Terre et climat", "vues": 621, "likes": 46, "commentaires": 1, "partages": 0, "engagement": 0.0757, "visionnage_moyen_s": null},
+    {"numero": 4, "date": "2026-11-28", "question": "Et si le Soleil s'éteignait d'un coup ?", "theme": "espace", "vues": 241, "likes": 14, "commentaires": 0, "partages": 1, "engagement": 0.0622, "visionnage_moyen_s": null},
+    {"numero": 5, "date": "2026-11-29", "question": "Et si la Terre s'arrêtait de tourner ?", "theme": "physique / Terre", "vues": 644, "likes": 35, "commentaires": 2, "partages": 1, "engagement": 0.059, "visionnage_moyen_s": null, "note": "publiée à 12:23 (Paris) selon Metricool"},
+    {"numero": 6, "date": "2026-11-30", "question": "Et si Internet s'arrêtait partout dans le monde ?", "theme": "technologie et Internet", "vues": 224, "likes": 18, "commentaires": 1, "partages": 0, "engagement": 0.0848, "visionnage_moyen_s": null},
+    {"numero": 7, "date": "2026-12-01", "question": "Et si la Terre avait des anneaux comme Saturne ?", "theme": "espace", "vues": 346, "likes": 16, "commentaires": 0, "partages": 0, "engagement": 0.0462, "visionnage_moyen_s": null},
+    {"numero": 8, "date": "2026-12-02", "question": "Et si tous les volcans se réveillaient en même temps ?", "theme": "Terre et climat", "vues": 262, "likes": 9, "commentaires": 1, "partages": 0, "engagement": 0.0382, "visionnage_moyen_s": null},
+    {"numero": 9, "date": "2026-12-05", "question": "Et si un astéroïde de 10 km fonçait sur la Terre ?", "theme": "espace", "vues": 308, "likes": 17, "commentaires": 0, "partages": 0, "engagement": 0.0552, "visionnage_moyen_s": null, "note": "publiée à 15:06 (Paris) selon Metricool"},
+    {"numero": 10, "date": "2026-12-06", "question": "Et si tous les insectes disparaissaient ?", "theme": "animaux et nature", "vues": null, "engagement": null, "visionnage_moyen_s": null, "note": "non disponible dans Metricool (publiée le jour même)"}
   ]
 }

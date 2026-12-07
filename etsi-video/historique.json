@@ -139,5 +139,19 @@
     "voix_id": "3Tp5mYhT9wrfnry9pzvV",
     "credits_elevenlabs": 1835,
     "fichier": "etsi-010-insectes-disparus.mp4"
+  },
+  {
+    "numero": 11,
+    "date": "2026-12-07",
+    "slug": "011-champ-magnetique",
+    "question": "Et si la Terre perdait son bouclier magnétique ?",
+    "theme": "physique / Terre",
+    "duree_s": 91.5,
+    "publie": true,
+    "heure": "18:47",
+    "voix": "Hugo",
+    "voix_id": "3Tp5mYhT9wrfnry9pzvV",
+    "credits_elevenlabs": 1928,
+    "fichier": "etsi-011-champ-magnetique.mp4"
   }
 ]

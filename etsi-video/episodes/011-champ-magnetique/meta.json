@@ -1,0 +1,24 @@
+{
+  "titre": "Et si la Terre perdait son bouclier magnétique ?",
+  "domaine": "physique / Terre",
+  "style": "classic",
+  "legende": "Un bouclier invisible te protège en ce moment même… et il s'affaiblit depuis plus de 150 ans. Tu irais voir des aurores à l'équateur ?",
+  "hashtags": ["#etsi", "#lesaviezvous", "#apprendresurtiktok", "#science", "#espace", "#aurores", "#terre"],
+  "sources": [
+    "https://www.usgs.gov/faqs/it-true-earths-magnetic-field-occasionally-reverses-its-polarity",
+    "https://www.livescience.com/18426-earth-magnetic-poles-flip.html",
+    "https://www.nationalgeographic.com/science/article/earth-magnetic-field-flip-north-south-poles-science",
+    "https://www.esa.int/ESA_Multimedia/Images/2012/09/Earth_s_stormy_heart",
+    "https://geomag.nrcan.gc.ca/mag_fld/fld-en.php",
+    "https://www.nasa.gov/news-release/nasa-mission-reveals-speed-of-solar-wind-stripping-martian-atmosphere",
+    "https://svs.gsfc.nasa.gov/12046",
+    "https://news.harvard.edu/gazette/story/2023/07/revisiting-timeline-that-pinpoints-when-mars-lost-its-dynamo",
+    "https://www.universetoday.com/articles/when-did-mars-lose-its-global-magnetic-field",
+    "https://www.unsw.edu.au/newsroom/news/2021/02/earth-s-magnetic-field-broke-down-42-000-years-ago-and-caused-ma",
+    "https://www.universetoday.com/166893/41000-years-ago-earths-shield-went-down/",
+    "https://www.nesdis.noaa.gov/about/k-12-education/space-weather/what-was-the-carrington-event",
+    "https://www.space.com/the-carrington-event",
+    "https://www.unc.edu/posts/2025/02/12/dancing-turtles-unlock-scientific-discovery/"
+  ],
+  "voix": "Hugo (3Tp5mYhT9wrfnry9pzvV), ElevenLabs eleven_v4"
+}

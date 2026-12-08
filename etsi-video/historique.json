@@ -153,5 +153,19 @@
     "voix_id": "3Tp5mYhT9wrfnry9pzvV",
     "credits_elevenlabs": 1928,
     "fichier": "etsi-011-champ-magnetique.mp4"
+  },
+  {
+    "numero": 12,
+    "date": "2026-12-08",
+    "slug": "012-oceans-disparus",
+    "question": "Et si tous les océans disparaissaient d'un coup ?",
+    "theme": "Terre et climat",
+    "duree_s": 78.8,
+    "publie": true,
+    "heure": "18:47",
+    "voix": "Hugo",
+    "voix_id": "3Tp5mYhT9wrfnry9pzvV",
+    "credits_elevenlabs": 1713,
+    "fichier": "etsi-012-oceans-disparus.mp4"
   }
 ]
